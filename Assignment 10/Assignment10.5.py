@@ -9,7 +9,7 @@
 def OddNum(No):
     Data = []
 
-    for i in range(1,No):
+    for i in range(1,No+1):
         if(i % 2 != 0):
             Data.append(i)
     return Data
