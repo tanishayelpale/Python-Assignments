@@ -1,0 +1,30 @@
+#####################################################################################################################
+##  
+##  Problem Statement : Write a program which accept one number from user and check whether it is prime or not.
+##  Input : 5
+##  Output : It is Prime Number
+##
+####################################################################################################################
+
+def ChkPrime(No):
+    if(No <= 1):
+        return False
+
+    for i in range(2,No):
+        if(No % i == 0):
+            return False
+
+    return True
+    
+def main():
+    Value = int(input("Enter a number : "))
+
+    Answer = ChkPrime(Value)
+
+    if(Answer == True):
+        print("It is Prime Number")
+    else:
+        print("It is not Prime Number")
+
+if __name__ == "__main__":
+    main()
